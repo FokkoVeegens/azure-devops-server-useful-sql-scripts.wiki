@@ -9,6 +9,33 @@ sequenceDiagram
     Christie-)Josh: See you later!
 ```
 
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "ID": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+              [-90,35],
+              [-90,30],
+              [-85,30],
+              [-85,35],
+              [-90,35]
+          ]
+        ]
+      }
+    }
+  ]
+}
+```
+
 ```stl
  solid FLIRIS  
 facet normal  0.955654E-01 -0.966960E+00  0.236339E+00
